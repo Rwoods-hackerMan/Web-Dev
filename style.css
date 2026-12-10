@@ -1,0 +1,22 @@
+.menu{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.card{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    padding: 10px;
+    border-radius: 10px;
+
+    text-decoration: none;
+    color: white;
+    background: #1f1f1f;
+    transition: 0.3s;
+}
+.card:hover{
+    background: #000000;
+    color: #f1f1f1;
+}
