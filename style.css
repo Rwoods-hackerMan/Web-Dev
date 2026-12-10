@@ -1,3 +1,11 @@
+main{
+    margin-left: 20px;
+    PADDING: 20px;
+    background-color: #0ad110;
+}
+
+
+
 .menu{
     display: flex;
     flex-wrap: wrap;
